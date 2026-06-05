@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "supertool:super_ingot_block"
+  ],
+  "result": {
+    "id": "supertool:super_ingot",
+    "count": 9
+  }
+}

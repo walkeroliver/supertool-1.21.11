@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "supertool:block/super_ingot_ore"
+    }
+  }
+}

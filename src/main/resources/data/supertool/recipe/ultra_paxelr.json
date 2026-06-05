@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 12",
+    " 45",
+    "6  "
+  ],
+  "key": {
+    "1": "supertool:ultra_shovel",
+    "2": "supertool:ultra_sword",
+    "4": "supertool:ultra_pickaxe",
+    "5": "supertool:ultra_axe",
+    "6": "minecraft:stick"
+  },
+  "result": {
+    "id": "supertool:ultra_paxel",
+    "count": 1
+  },
+  "category": "equipment"
+}

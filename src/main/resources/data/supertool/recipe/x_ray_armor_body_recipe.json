@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": "supertool:x_ray",
+    "2": "supertool:x_ray",
+    "3": "supertool:x_ray",
+    "4": "supertool:x_ray",
+    "5": "supertool:x_ray",
+    "6": "supertool:x_ray",
+    "7": "supertool:x_ray",
+    "8": "supertool:x_ray"
+  },
+  "result": {
+    "id": "supertool:x_ray_armor_chestplate",
+    "count": 1
+  },
+  "category": "equipment"
+}

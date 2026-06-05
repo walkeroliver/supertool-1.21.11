@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "supertool:block/x_ray_ore"
+    }
+  }
+}

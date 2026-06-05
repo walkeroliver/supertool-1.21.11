@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 2",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": "supertool:super_ingot",
+    "2": "supertool:super_ingot",
+    "3": "supertool:super_ingot",
+    "4": "supertool:super_ingot",
+    "5": "supertool:super_ingot",
+    "6": "supertool:super_ingot",
+    "7": "supertool:super_ingot",
+    "8": "supertool:super_ingot"
+  },
+  "result": {
+    "id": "supertool:super_ingot_armor_chestplate",
+    "count": 1
+  },
+  "category": "equipment"
+}

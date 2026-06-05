@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0",
+    "1",
+    "2"
+  ],
+  "key": {
+    "0": "supertool:x_ray",
+    "1": "supertool:x_ray",
+    "2": "minecraft:stick"
+  },
+  "result": {
+    "id": "supertool:x_ray_sword",
+    "count": 1
+  },
+  "category": "equipment"
+}

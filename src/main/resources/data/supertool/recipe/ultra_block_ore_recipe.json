@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "supertool:ultra_block"
+  ],
+  "result": {
+    "id": "supertool:ultra",
+    "count": 9
+  }
+}

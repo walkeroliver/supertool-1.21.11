@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "supertool:super_ingot_block",
+    "supertool:super_ingot_ore",
+    "supertool:x_ray_block",
+    "supertool:x_ray_ore",
+    "supertool:super_x_ray_block",
+    "supertool:ultra_block"
+  ]
+}

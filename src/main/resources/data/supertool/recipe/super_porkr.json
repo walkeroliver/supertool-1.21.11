@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": "supertool:super_ingot",
+    "3": "supertool:super_ingot",
+    "4": "minecraft:cooked_porkchop",
+    "5": "supertool:super_ingot",
+    "7": "supertool:super_ingot"
+  },
+  "result": {
+    "id": "supertool:super_pork",
+    "count": 1
+  },
+  "category": "equipment"
+}

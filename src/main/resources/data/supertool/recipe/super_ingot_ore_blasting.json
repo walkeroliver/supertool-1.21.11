@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1,
+  "ingredient": "supertool:super_ingot_ore",
+  "result": {
+    "id": "supertool:super_ingot"
+  }
+}
