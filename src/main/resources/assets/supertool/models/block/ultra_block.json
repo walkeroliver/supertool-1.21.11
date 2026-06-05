@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "supertool:block/blockultrablock",
+    "particle": "supertool:block/blockultrablock"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    " 4 ",
+    " 7 "
+  ],
+  "key": {
+    "0": "supertool:super_ingot",
+    "1": "supertool:super_ingot",
+    "2": "supertool:super_ingot",
+    "4": "minecraft:stick",
+    "7": "minecraft:stick"
+  },
+  "result": {
+    "id": "supertool:super_ingot_pickaxe",
+    "count": 1
+  },
+  "category": "equipment"
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "supertool:super_x_ray_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "supertool:super_x_ray_armor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    " 4 ",
+    " 7 "
+  ],
+  "key": {
+    "0": "supertool:ultra",
+    "1": "supertool:ultra",
+    "2": "supertool:ultra",
+    "4": "minecraft:stick",
+    "7": "minecraft:stick"
+  },
+  "result": {
+    "id": "supertool:ultra_pickaxe",
+    "count": 1
+  },
+  "category": "equipment"
+}

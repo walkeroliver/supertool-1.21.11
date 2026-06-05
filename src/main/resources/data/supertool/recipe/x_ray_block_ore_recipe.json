@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "supertool:x_ray_block"
+  ],
+  "result": {
+    "id": "supertool:x_ray",
+    "count": 9
+  }
+}

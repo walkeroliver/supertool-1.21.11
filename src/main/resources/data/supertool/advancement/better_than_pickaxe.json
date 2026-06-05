@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "supertool:super_paxel"
+    },
+    "title": {
+      "translate": "advancements.better_than_pickaxe.title"
+    },
+    "description": {
+      "translate": "advancements.better_than_pickaxe.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "better_than_pickaxe": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  },
+  "parent": "supertool:light_eye"
+}

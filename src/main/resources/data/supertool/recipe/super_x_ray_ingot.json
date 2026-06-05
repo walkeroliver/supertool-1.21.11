@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "101",
+    "020",
+    "101"
+  ],
+  "key": {
+    "0": "supertool:x_ray",
+    "1": "supertool:super_ingot",
+    "2": "minecraft:diamond"
+  },
+  "result": {
+    "id": "supertool:super_x_ray",
+    "count": 1
+  },
+  "category": "equipment"
+}

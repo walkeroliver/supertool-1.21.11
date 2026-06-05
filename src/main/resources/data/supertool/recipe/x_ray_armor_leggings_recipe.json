@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "3 5",
+    "6 8"
+  ],
+  "key": {
+    "0": "supertool:x_ray",
+    "1": "supertool:x_ray",
+    "2": "supertool:x_ray",
+    "3": "supertool:x_ray",
+    "5": "supertool:x_ray",
+    "6": "supertool:x_ray",
+    "8": "supertool:x_ray"
+  },
+  "result": {
+    "id": "supertool:x_ray_armor_leggings",
+    "count": 1
+  },
+  "category": "equipment"
+}

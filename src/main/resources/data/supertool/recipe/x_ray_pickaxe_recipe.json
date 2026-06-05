@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    " 4 ",
+    " 7 "
+  ],
+  "key": {
+    "0": "supertool:x_ray",
+    "1": "supertool:x_ray",
+    "2": "supertool:x_ray",
+    "4": "minecraft:stick",
+    "7": "minecraft:stick"
+  },
+  "result": {
+    "id": "supertool:x_ray_pickaxe",
+    "count": 1
+  },
+  "category": "equipment"
+}

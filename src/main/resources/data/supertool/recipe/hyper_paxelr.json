@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 1",
+    " 2 ",
+    " 3 "
+  ],
+  "key": {
+    "0": "supertool:x_ray",
+    "1": "supertool:ultra",
+    "2": "supertool:super_x_ray",
+    "3": "supertool:super_ingot"
+  },
+  "result": {
+    "id": "supertool:hyper_paxel",
+    "count": 1
+  },
+  "category": "equipment"
+}

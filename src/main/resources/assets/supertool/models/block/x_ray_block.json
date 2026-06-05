@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "supertool:block/xrayblock",
+    "up": "supertool:block/xrayblock",
+    "north": "supertool:block/xrayblock",
+    "east": "supertool:block/xrayblock",
+    "south": "supertool:block/xrayblock",
+    "west": "supertool:block/xrayblock",
+    "particle": "supertool:block/xrayblock"
+  }
+}

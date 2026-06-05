@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "supertool:x_ray_ore"
+    },
+    "title": {
+      "translate": "advancements.light_eye.title"
+    },
+    "description": {
+      "translate": "advancements.light_eye.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "light_eye": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1
+  }
+}

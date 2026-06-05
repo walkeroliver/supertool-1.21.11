@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Minecraft dev runtime
+run/
+
+# IDE and editor local files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and crash reports
+*.log
+logs/
+crash-reports/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Data generator cache
+src/generated/resources/.cache/

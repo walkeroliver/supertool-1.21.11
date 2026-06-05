@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    " 3",
+    " 5"
+  ],
+  "key": {
+    "0": "supertool:super_x_ray",
+    "1": "supertool:super_x_ray",
+    "3": "minecraft:stick",
+    "5": "minecraft:stick"
+  },
+  "result": {
+    "id": "supertool:super_x_ray_hoe",
+    "count": 1
+  },
+  "category": "equipment"
+}

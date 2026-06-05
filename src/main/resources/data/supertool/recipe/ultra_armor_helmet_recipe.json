@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "3 5"
+  ],
+  "key": {
+    "0": "supertool:ultra",
+    "1": "supertool:ultra",
+    "2": "supertool:ultra",
+    "3": "supertool:ultra",
+    "5": "supertool:ultra"
+  },
+  "result": {
+    "id": "supertool:ultra_armor_helmet",
+    "count": 1
+  },
+  "category": "equipment"
+}
